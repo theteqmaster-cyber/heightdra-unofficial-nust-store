@@ -34,9 +34,10 @@ export default function RootLayout({ children }) {
 
         <footer style={{ marginTop: 'auto', padding: '30px', textAlign: 'center', color: 'var(--text-secondary)', fontSize: '0.9rem', borderTop: '1px solid var(--panel-border)', background: 'rgba(0,0,0,0.5)', backdropFilter: 'blur(10px)', zIndex: 10 }}>
           <p style={{ marginBottom: '10px', fontSize: '1.1rem' }}>
-            engineered by <a href="https://portfolio-site-for-mphatic-teqmaste.vercel.app/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent-primary)', textDecoration: 'none', fontWeight: 'bold' }}>mphathisi</a>
+            Engineered by <a href="https://mphathisi.com" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent-primary)', textDecoration: 'none', fontWeight: 'bold' }}>Mphathisi Ndlovu</a> (M.P.A.S) &middot;{' '}
+            <a href="https://github.com/theteqmaster-cyber/heightdra-unofficial-nust-store" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent-primary)', textDecoration: 'none' }}>GitHub</a>
           </p>
-          <p>© {new Date().getFullYear()} Heightdra • +263787146103</p>
+          <p>© {new Date().getFullYear()} Heightdra • +263 787 146 103</p>
         </footer>
       </body>
     </html>
